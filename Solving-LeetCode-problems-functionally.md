@@ -1,1 +1,0 @@
-# leetcode-fun wiki!
